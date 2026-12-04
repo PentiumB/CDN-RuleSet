@@ -5,7 +5,7 @@
 ---
 ## RWP Shop
 
-[<img src="apps/frontend/src/assets/rwp-logo.svg" width="56" align="left" alt="RWP Shop">](https://rwp.rw)
+[<img src="rwp.svg" width="56" align="left" alt="RWP Shop">](https://rwp.rw)
 
 [**RWP Shop**](https://rwp.rw) — лучший многофункциональный бот для VPN-коммерции на Remnawave:
 личный кабинет клиента, платежи, подписки, поддержка, партнёрская программа и аналитика. Работает
