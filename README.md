@@ -3,6 +3,15 @@
 ### *CIDR-диапазоны для популярных CDN-сервисов в формате `.dat` (GeoIP/Xray), `.mrs` (mihomo), `.srs` (sing-box) и `.sum` (plain text) на основе многих источников*
 
 ---
+## RWP Shop
+
+[<img src="apps/frontend/src/assets/rwp-logo.svg" width="56" align="left" alt="RWP Shop">](https://rwp.rw)
+
+[**RWP Shop**](https://rwp.rw) — лучший многофункциональный бот для VPN-коммерции на Remnawave:
+личный кабинет клиента, платежи, подписки, поддержка, партнёрская программа и аналитика. Работает
+в браузере и как Mini App в Telegram.
+**Скидка 15%** по промокоду **`PENTIUMB`**.
+---
 
 ## 📋 Используемые CDN-сервисы
 
